@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Code Breaker – The Array Heist</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>Code Breaker – The Array Heist</h1>
+
+  <div class="level-info">Level: <span id="levelNum">1</span></div>
+  <div class="timer-info">Time Left: <span id="timer">60</span> sec</div>
+
+  <div class="array-container" id="arrayContainer"></div>
+
+  <div class="panel">
+    <div class="inputs-row">
+      <div>
+        <label for="insertIndex">Insert at Index</label>
+        <input type="number" id="insertIndex" min="0" max="9" />
+      </div>
+      <div>
+        <label for="insertValue">Value (0-9)</label>
+        <input type="number" id="insertValue" min="0" max="9" />
+      </div>
+      <button id="btnInsert">Insert</button>
+    </div>
+
+    <div class="inputs-row">
+      <div>
+        <label for="deleteIndex">Delete at Index</label>
+        <input type="number" id="deleteIndex" min="0" max="9" />
+      </div>
+      <button id="btnDelete">Delete</button>
+    </div>
+
+    <div class="inputs-row">
+      <div>
+        <label for="patternInput">Search Pattern (e.g. 2,1,4)</label>
+        <input type="text" id="patternInput" placeholder="e.g. 1,2,3" />
+      </div>
+      <button id="btnSearch">Search</button>
+    </div>
+
+    <div class="inputs-row" style="justify-content: flex-end; margin-top:20px;">
+      <button id="btnReset">Reset</button>
+    </div>
+
+    <div class="feedback" id="feedback"></div>
+  </div>
+
+  <footer>© 2025 Code Breaker Game | Created by Perplexity AI</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
